@@ -1,0 +1,8 @@
+ultralytics
+joblib
+opencv-python
+numpy
+pyyaml
+torch
+matplotlib
+seaborn
